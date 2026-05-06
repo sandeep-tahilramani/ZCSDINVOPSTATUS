@@ -1,0 +1,69 @@
+{
+    "resources": [
+        {
+            "name": "di.code-validation.core_issues.json"
+        },
+        {
+            "name": "manifest.json"
+        },
+        {
+            "name": "Component.js"
+        },
+        {
+            "name": "changes/changes-bundle.json"
+        },
+        {
+            "name": "manifest-bundle.zip"
+        },
+        {
+            "name": "Component-preload.js",
+            "merged": true
+        },
+        {
+            "name": "Component-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "localService/mockserver-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "../sap-ui-version.json"
+        },
+        {
+            "name": "neo-app.json"
+        },
+        {
+            "name": "localService/mockserver.js"
+        },
+        {
+            "name": "localService/ZCSD_INV_OP_STATUS_CDS_VAN.xml"
+        },
+        {
+            "name": "localService/metadata.xml"
+        },
+        {
+            "name": "i18n/ListReport/ZCSD_INV_OP_STATUS/i18n.properties",
+            "raw": "i18n/i18n.properties"
+        },
+        {
+            "name": "i18n/i18n.properties",
+            "raw": "i18n/i18n.properties"
+        },
+        {
+            "name": "changes/id_1563222449805_109_propertyChange.change"
+        },
+        {
+            "name": "changes/id_1563222433864_108_propertyChange.change"
+        },
+        {
+            "name": "changes/id_1563221735051_118_propertyChange.change"
+        },
+        {
+            "name": "changes/id_1563221514976_108_propertyChange.change"
+        },
+        {
+            "name": "annotations/annotations.xml"
+        }
+    ]
+}

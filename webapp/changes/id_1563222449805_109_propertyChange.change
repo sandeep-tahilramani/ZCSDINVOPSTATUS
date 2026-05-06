@@ -1,0 +1,42 @@
+{
+	"fileName": "id_1563222449805_109_propertyChange",
+	"fileType": "change",
+	"changeType": "propertyChange",
+	"moduleName": "",
+	"reference": "ZCSDINVOPSTATUS.Component",
+	"packageName": "$TMP",
+	"content": {
+		"property": "standardItemText",
+		"newValue": "Invoice"
+	},
+	"selector": {
+		"id": "ZCSDINVOPSTATUS::sap.suite.ui.generic.template.ListReport.view.ListReport::ZCSD_INV_OP_STATUS--listReport-variant",
+		"type": "sap.ui.comp.smartvariants.SmartVariantManagement",
+		"idIsLocal": false
+	},
+	"layer": "CUSTOMER_BASE",
+	"texts": {},
+	"namespace": "apps/ZCSDINVOPSTATUS/changes/",
+	"projectId": "ZCSDINVOPSTATUS",
+	"creation": "2019-07-15T20:27:58.917Z",
+	"originalLanguage": "EN",
+	"conditions": {},
+	"context": "",
+	"support": {
+		"generator": "Change.createInitialFileContent",
+		"service": "",
+		"user": "",
+		"sapui5Version": "1.67.1",
+		"sourceChangeFileName": "",
+		"compositeCommand": ""
+	},
+	"oDataInformation": {},
+	"dependentSelector": {},
+	"validAppVersions": {
+		"creation": "1.0.0",
+		"from": "1.0.0",
+		"to": "1.0.0"
+	},
+	"jsOnly": false,
+	"variantReference": ""
+}
